@@ -128,7 +128,7 @@ function updateMonthAndYear() {
 //
 
 function formatDate(date) {
-    const options = { day: 'numeric', month: 'short', year: '2-digit' };
+    const options = { day: 'numeric', month: 'short', year: 'numeric' };
     let formattedDate = new Date(date).toLocaleDateString('th-TH', options);
     formattedDate = formattedDate.replace(/ /g, ' ').replace(/\./g, '');
     const months = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
