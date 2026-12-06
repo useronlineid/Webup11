@@ -145,31 +145,31 @@ function updateDisplay() {
         // Draw background image
         ctx.drawImage(backgroundImage, 0, 0, canvas.width, canvas.height);
 
-        drawText(ctx, `เงินเข้า`, 131.5,85,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `ประเภท`, 131.5,145,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `เข้าบัญชี`, 131.5,207,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `จากบัญชี`, 131.5,271.5,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `ยอดที่ใช้ได้`, 131.5,335.4,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `วันที่ทำรายการ`, 131.5,399,30, 'SFThonburiRegular', '#596163', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `เงินเข้า`, 131.5,85,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `ประเภท`, 131.5,145,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `เข้าบัญชี`, 131.5,207,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `จากบัญชี`, 131.5,271.5,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `ยอดที่ใช้ได้`, 131.5,335.4,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `วันที่ทำรายการ`, 131.5,399,30, 'SFThonburiRegular', '#35393c', 'left', 1.5, 3, 0, 0, 1250,0);
 
-        drawText(ctx, `บาท`, 669, 85, 30, 'SFThonburiRegular', '#596163', 'right', 40, 3, 0, 0, 1250, 0);
+        drawText(ctx, `บาท`, 669, 85, 30, 'SFThonburiRegular', '#35393c', 'right', 40, 3, 0, 0, 1250, 0);
         const bathWidth = ctx.measureText(`-`).width;
-        drawText(ctx, `${money01}`, 669 - bathWidth - 55, 85, 36, 'SFThonburiSemiBold', '#4d90c4', 'right', 40, 3, 0, 0, 1250, -1.5);
+        drawText(ctx, `${money01}`, 669 - bathWidth - 55, 85, 36, 'SFThonburiSemiBold', '#0fa1d6', 'right', 40, 3, 0, 0, 1250, -1.5);
 
 
-        drawText(ctx, `เงินโอนเข้า`, 669,145,30, 'SFThonburiRegular', '#596163', 'right', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `${senderaccount}`, 669,207,27, 'SFThonburiSemiBold', '#000000', 'right', 1.5, 3, 0, 0, 1250,-0.25);
-        drawText(ctx, `${bank1} ${receiveraccount}`, 669,271.5,27, 'SFThonburiSemiBold', '#000000', 'right', 1.5, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `เงินโอนเข้า`, 669,145,30, 'SFThonburiRegular', '#35393c', 'right', 1.5, 3, 0, 0, 1250,0);
+        drawText(ctx, `${senderaccount}`, 669,207,27, 'SFThonburiSemiBold', '#1b1b1b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `${bank1} ${receiveraccount}`, 669,271.5,27, 'SFThonburiSemiBold', '#1b1b1b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
 
 
 
 
-        drawText(ctx, `บาท`, 669, 335.4, 30, 'SFThonburiRegular', '#596163', 'right', 40, 3, 0, 0, 1250, 0);
+        drawText(ctx, `บาท`, 669, 335.4, 30, 'SFThonburiRegular', '#35393c', 'right', 40, 3, 0, 0, 1250, 0);
         const bath1Width = ctx.measureText(`-`).width;
-        drawText(ctx, `${money02}`, 669 - bath1Width - 55, 335.4, 30, 'SFThonburiRegular', '#596163', 'right', 40, 3, 0, 0, 1250, -1.5);
+        drawText(ctx, `${money02}`, 669 - bath1Width - 55, 335.4, 30, 'SFThonburiRegular', '#35393c', 'right', 40, 3, 0, 0, 1250, -1.5);
 
 
-        drawText(ctx, `${formattedDate} ${formattedTime}`, 669, 399,30, 'SFThonburiRegular', '#596163', 'right', 40, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `${formattedDate} ${formattedTime}`, 669, 399,30, 'SFThonburiRegular', '#35393c', 'right', 40, 3, 0, 0, 1250,-0.25);
 
         drawText(ctx, `${formattedTimePlusOne}`, 677.6, 500,22, 'SFThonburiSemiBold', '#576d96', 'left', 40, 3, 0, 0, 1250,-0.50);
 
