@@ -159,9 +159,9 @@ function updateDisplay() {
 
 
         drawText(ctx, `เงินโอนเข้า`, 669,145,30, 'SFThonburiRegular', '#35393c', 'right', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `${senderaccount}`, 669,207,27, 'SFThonburiSemiBold', '#30383b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
-        drawText(ctx, `${bank1} ${receiveraccount}`, 669,271.5,27, 'SFThonburiSemiBold', '#30383b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
-        drawText(ctx, `${receivername}`, 669,335.4,30, 'SFThonburiSemiBold', '#30383b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `${senderaccount}`, 669,207,27, 'SFThonburiSemiBold', '#1b1b1b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `${bank1} ${receiveraccount}`, 669,271.5,27, 'SFThonburiSemiBold', '#1b1b1b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
+        drawText(ctx, `${receivername}`, 669,335.4,30, 'SFThonburiSemiBold', '#1b1b1b', 'right', 1.5, 3, 0, 0, 1250,-0.25);
 
 
 
