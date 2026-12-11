@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สลิปบริษัท SCB</title>
+    <link rel="stylesheet" href="../css/slip.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+
+
+</head>
+<body onload="updateDisplay()">
+    <div class="container">
+        <div class="display-container">
+            <div class="display" id="display">
+                <canvas id="canvas" width="900" height="1273"></canvas>
+                <button onclick="downloadImage()">คัดลอกเป็นรูปภาพ</button>
+            </div>
+        </div>
+        <div class="form-container">
+            <h1>สลิปบริษัท SCB</h1>
+
+                <label for="datetime1">(วันที่/เวลา)อัปเดตล่าสุดเมื่อ:</label>
+                <input type="datetime-local" id="datetime1"
+                    step="1" required oninput="updateDisplay()">
+
+                <label for="datetime2">(วันที่/เวลา)วันที่ทำรายการ:</label>
+                <input type="datetime-local" id="datetime2"
+                    step="1" required oninput="updateDisplay()">
+
+                <label for="datetime3">(วันที่/เวลา)วันที่รายการมีผล:</label>
+                <input type="datetime-local" id="datetime3"
+                    step="1" required oninput="updateDisplay()">
+
+                <label for="datetime4">(วันที่/เวลา)เลขที่กลุ่มรายการ:</label>
+                 <input type="datetime-local" id="datetime4"
+                     step="1" required oninput="updateDisplay()">
+
+                     <label>ผู้โอนเงิน<br>รายละเอียดผู้จ่ายเงิน:</label>
+                <input type="text" id="accountname2" name="accountname2" value="บริษัท จัสท์ลิงค์ โซลูชันส์ จำกัด" oninput="updateDisplay()">
+
+                <input type="text" id="bankname" name="bankname" value="Siam Commercial Bank PCL," oninput="updateDisplay()">
+                <input type="text" id="accountno2" name="accountno2" value="XXX-XXX875-0" oninput="updateDisplay()">
+
+                     <label>ผู้รับเงิน<br>ชื่อบัญชี/เลขที่บัญชี/ชื่อผลิตภัณฑ์:</label>
+                <input type="text" id="accountname1" name="accountname1" value="นาย ประสิทธิ์ ครองสุข" oninput="updateDisplay()">
+
+                <input type="text" id="accountno1" name="accountno1" value="x-5317" oninput="updateDisplay()">
+                <select id="productname1" name="productname1" onchange="updateDisplay()">
+                    <option value="บริการโอนเงินต่างธนาคาร-มีผลทันที">บริการโอนเงินต่างธนาคาร-มีผลทันที</option>
+                    <option value="บริการพร้อมเพย์-มีผลทันที">บริการพร้อมเพย์-มีผลทันที</option>
+                </select>
+
+                <label for="amount1">จำนวนเงิน:</label>
+                <input type="text" id="amount1" name="amount1" value="3,200.00" oninput="updateDisplay()">
+                
+                <label for="notes">หมายเหตุ/บันทึกช่วยจำ</label>
+                <input type="text" id="notes" name="notes" value="" oninput="updateDisplay()">
+
+                <label>(10ตัว) x-0000 </label>
+                <label>(12ตัว) x-0000 </label>
+                <label>(พร้อมเพย์วอลเล็ท) <br>000XXXXXXXX0000 </label>
+    
+            </div>
+        </div>
+    </div>
+    <script src="../app/menu2/slipscb_sme.js"></script>
+</body>
+</html>
