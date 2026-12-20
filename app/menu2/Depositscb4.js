@@ -150,24 +150,24 @@ function updateDisplay() {
         drawText(ctx, `${formattedTimePlusOne}`, 98, 49, 23, 'SFThonburiSemiBold', '#ffffff', 'center', 1.5, 3, 0, 0, 800, -0.25);
 
         // Draw Transaction 1
-        drawText(ctx, `รายการเงินเข้า`, 85.7, 200.9, 22.3, 'SFThonburiSemiBold', '#3d3d3d', 'left', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `รายการเงินเข้า`, 85.7, 200.9, 23.3, 'SFThonburiRegular', '#454545', 'left', 1.5, 3, 0, 0, 1250, 0);
         drawText(ctx, `+${money01} บาท`, 85.7, 238, 25, 'SFThonburiBold', '#881cff', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `${name1} ${senderaccount1}`, 453.5, 283.8, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${bank1}`, 453.5, 316, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${senderaccount}`, 453.5, 353.5, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${formattedDate1} ${formattedTime1}`, 453.5, 391.5, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${remaining1} บาท`, 453.5, 438, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
+        drawText(ctx, `${name1} ${senderaccount1}`, 453.5, 283.8, 19.4, 'SFThonburiRegular', '#454545', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${bank1}`, 453.5, 316, 19.4, 'SFThonburiRegular', '#454545', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${senderaccount}`, 453.5, 353.5, 19.4, 'SFThonburiRegular', '#454545', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${formattedDate1} ${formattedTime1}`, 453.5, 391.5, 19.4, 'SFThonburiRegular', '#454545', 'right', 1.5, 3, 0, 0, 1250, -1);
+        drawText(ctx, `${remaining1} บาท`, 453.5, 438, 19.4, 'SFThonburiRegular', '#454545', 'right', 1.5, 3, 0, 0, 1250, -1);
 
         drawText(ctx, `${formattedTime1}`, 483, 610, 13, 'SFThonburiRegular', '#1b3422', 'left', 1.5, 3, 0, 0, 1250, -0.25);
 
         // Draw Transaction 2
-        drawText(ctx, `รายการเงินเข้า`, 85.7, 734, 22.3, 'SFThonburiSemiBold', '#3d3d3d', 'left', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `รายการเงินเข้า`, 85.7, 734, 23.3, 'SFThonburiRegular', '#454545', 'left', 1.5, 3, 0, 0, 1250, 0);
         drawText(ctx, `+${money02} บาท`, 85.7, 770, 25, 'SFThonburiBold', '#881cff', 'left', 1.5, 3, 0, 0, 1250,0);
-        drawText(ctx, `${name2} ${senderaccount2}`, 453.5, 817, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${bank2}`, 453.5, 848.7, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${senderaccount}`, 453.5, 886.8, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${formattedDate2} ${formattedTime2}`, 453.5, 924.9, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
-        drawText(ctx, `${remaining2} บาท`, 453.5, 971, 19.4, 'SFThonburiSemiBold', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
+        drawText(ctx, `${name2} ${senderaccount2}`, 453.5, 817, 19.4, 'SFThonburiRegular', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${bank2}`, 453.5, 848.7, 19.4, 'SFThonburiRegular', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${senderaccount}`, 453.5, 886.8, 19.4, 'SFThonburiRegular', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, 0);
+        drawText(ctx, `${formattedDate2} ${formattedTime2}`, 453.5, 924.9, 19.4, 'SFThonburiRegular', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
+        drawText(ctx, `${remaining2} บาท`, 453.5, 971, 19.4, 'SFThonburiRegular', '#3d3d3d', 'right', 1.5, 3, 0, 0, 1250, -1);
 
         drawText(ctx, `${formattedTime2}`, 483, 1142, 13, 'SFThonburiRegular', '#1b3422', 'left', 1.5, 3, 0, 0, 1250, -0.25);
         // Draw QR code if available
